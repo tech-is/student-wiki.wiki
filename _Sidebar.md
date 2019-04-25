@@ -11,5 +11,5 @@
 (4)[応用４会員一覧制作](応用４会員一覧制作)  
 (5)paizaでlaravel入門を学習  
 (6)[応用５laravel移行](laravel移行)  
-【STEP２】  チーム開発
+【STEP２】  チーム開発  
 (1)paizaでgit入門を学習
