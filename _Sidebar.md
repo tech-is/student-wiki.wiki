@@ -1,7 +1,7 @@
 【事前準備】  
 [学習の進め方](学習の進め方)    
 [ローカル環境を構築する](自分のPCにローカル環境を構築する)  
-[mysqllへユーザの登録](mysqlでユーザーの作成)
+[mysqllへユーザの登録](mysqlでユーザーの作成)  
 【参考資料】
 [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
 [Mysqlのindexについて](https://qiita.com/katsukii/items/3409e3c3c96580d37c2b)  
