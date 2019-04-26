@@ -16,7 +16,7 @@
 (5)paizaでlaravel入門を学習  
 (6)[応用５laravel移行](laravel移行)  
 【STEP2】  チーム開発  
-(1)paizaでgit入門を学習
+(1)paizaでgit入門を学習  
 (1)[ローカルにgitを入れる](ローカルにgitを入れる)
 
 【STEP3】自主制作
