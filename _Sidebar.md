@@ -6,6 +6,7 @@
 [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
 [Mysqlのindexについて](https://qiita.com/katsukii/items/3409e3c3c96580d37c2b)  
 [ローカルPCへgit環境の作り方](https://qiita.com/SkyLaptor/items/6347f38c8c010f4d5bd2)
+[gitコマンド集](gitコマンド集)
 ***
 【STEP1】web開発の基礎学習  
 (0)paizaでhtml・css・php・sql入門の学習  
