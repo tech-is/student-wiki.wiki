@@ -5,7 +5,7 @@
 【参考資料】  
 [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
 [Mysqlのindexについて](Mysqlのindexについて)  
-[ローカルPCへgit環境の作り方]((ローカルにgitを入れる))  
+[ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
 [gitコマンド集](gitコマンド集)
 ***
 【STEP1】web開発の基礎学習  
