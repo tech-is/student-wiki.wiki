@@ -4,7 +4,7 @@
 [mysqllへユーザの登録](mysqlでユーザーの作成)  
 【参考資料】  
 [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
-[Mysqlのindexについて](https://qiita.com/katsukii/items/3409e3c3c96580d37c2b)  
+[Mysqlのindexについて](Mysqlのindexについて)  
 [ローカルPCへgit環境の作り方]((ローカルにgitを入れる))  
 [gitコマンド集](gitコマンド集)
 ***
