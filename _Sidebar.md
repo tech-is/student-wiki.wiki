@@ -7,8 +7,7 @@
 [Mysqlのindexについて](Mysqlのindexについて)  
 [ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
 [gitコマンド集](gitコマンド集)  
-【進捗】  
-[学習進捗](学習進捗)  
+
 ***
 【STEP1】web開発の基礎学習  
 (0)paizaでhtml・css・php・sql入門の学習  
