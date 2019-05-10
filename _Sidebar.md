@@ -7,6 +7,7 @@
 [Mysqlのindexについて](Mysqlのindexについて)  
 [ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
 [gitコマンド集](gitコマンド集)  
+[Centosコマンド集](Centosコマンド集)  
 
 ***
 【STEP1】web開発の基礎学習  
