@@ -5,14 +5,22 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 
 ### Macの場合
 Macの場合はおおよその場合、既にapacheとphpはすでに入ってます。 
-ですので別にmysqlだけインストールする必要があるのですがそのためにまずmacでパッケージを管理するツール「brew」を入れます。 
+ですので別にmysqlだけインストールする必要があるのですがそのためにまずmacでパッケージを管理するツール「Homebrew」を入れます。 
 
-インストールコマンド(そのままコピーして貼り付け)  
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"  
-
-<img width="651" alt="スクリーンショット 2019-04-25 12 08 31" src="https://user-images.githubusercontent.com/49708888/56707198-d9c42380-6752-11e9-9d0e-68a6ff51b22c.png">
-
-インストールが完了したら下記のようにmysql1を起動してみる
-<img width="651" alt="スクリーンショット 2019-04-25 12 09 59" src="https://user-images.githubusercontent.com/49708888/56707250-0f690c80-6753-11e9-9042-0126ab371049.png">
-  
-
+* Homebrewのインストール(そのままコピーして貼り付け)
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+* 続いてmysqlをインストール
+```
+brew install mysql
+```
+> MySQL 8.0の`caching_sha2_password`認証方式にPHPが対応していないため、従来の認証方式に変更します。
+> `/usr/local/etc/my.cnf`を開いて末尾に以下を追加します。将来PHPが対応すれば、この操作は不要となります。
+> ```
+> default_authentication_plugin=mysql_native_password
+> ```
+* MySQLの起動
+```
+brew services start mysql
+```
