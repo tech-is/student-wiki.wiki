@@ -15,8 +15,12 @@ Macの場合はおおよその場合、既にapacheとphpはすでに入って�
 ```
 brew install mysql
 ```
-> MySQL 8.0の`caching_sha2_password`認証方式にPHPが対応していないため、従来の認証方式に変更します。
-> `/usr/local/etc/my.cnf`を開いて末尾に以下を追加します。将来PHPが対応すれば、この操作は不要となります。
+> MySQL 8.0の`caching_sha2_password`認証方式にPHPがまだ対応していないため、従来の認証方式に変更します。  
+> 設定ファイルを開きます。
+> ```
+> open -e /usr/local/etc/my.cnf
+> ```
+> 末尾に以下を追加します。将来PHPが対応すれば、この操作は不要となります。
 > ```
 > default_authentication_plugin=mysql_native_password
 > ```
