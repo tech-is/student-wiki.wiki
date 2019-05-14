@@ -77,10 +77,10 @@ MySQLを起動します
 brew services start mysql
 ```
 
-### phpファイルの編集
+### phpファイルの作成・編集
 
 デフォルトでDocumentRootフォルダは `/usr/local/var/www` となっています。  
-次でvscodeを起動して編集します。
+次でvscodeを起動して作成・編集します。
 ```
 code /usr/local/var/www
 ```
