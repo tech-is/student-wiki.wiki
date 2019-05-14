@@ -27,7 +27,8 @@
 (2)[ローカルにgitを入れる](ローカルにgitを入れる)  
 (3)gitシュミレーション  
 (4)[システム開発の進め方](システム開発の進め方)  
-(5)[Techisでのチーム開発](Techisでのチーム開発)
+(5)[Techisでのチーム開発](Techisでのチーム開発)  
+[設計書テンプレート](https://drive.google.com/open?id=1fLJz_PHgzFu5GiJAmxQ6SsY1brDBO0aD)
 
 
 【STEP3】自主制作
