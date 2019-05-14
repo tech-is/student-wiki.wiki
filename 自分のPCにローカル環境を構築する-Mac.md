@@ -80,7 +80,7 @@ brew services start mysql
 ### phpファイルの作成・編集
 
 デフォルトでDocumentRootフォルダは `/usr/local/var/www` となっています。  
-次でvscodeを起動して作成・編集します。
+次でvscodeを起動してphpファイルを作成・編集します。
 ```
 code /usr/local/var/www
 ```
