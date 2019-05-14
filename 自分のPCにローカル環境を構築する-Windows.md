@@ -6,7 +6,7 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 
 ### Visual Studio Codeのインストール
 
-[Visual Studio Codeのサイト](https://code.visualstudio.com/)の「Download for Mac」でダウンロードしてインストールします。 
+[Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
 
 ### MySQL Workbenchのインストール
 
