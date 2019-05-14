@@ -82,7 +82,7 @@ brew services start mysql
 MySQL公式のGUIクライアントツールです。  
 [ダウンロードサイト](https://dev.mysql.com/downloads/workbench/)から入手してインストールします。  
 
-> アカウント作成を求められますが「No thanks, just start my download.」をクリックすると作らずに入手できます。  
+> アカウント作成を求められますが「No thanks, just start my download.」をクリックすると作らずに入手できます。
 > 使い方は「MySQL Workbench 使い方」などでググって調べてみましょう。
 
 ### phpファイルの作成・編集
