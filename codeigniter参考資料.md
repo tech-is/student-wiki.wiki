@@ -1,0 +1,2 @@
+### URL/index.php/bbs ←index.phpを取り除きたい
+http://onocom.net/blog/codeigniter-3%E3%81%A7url%E3%81%AB%E4%BB%98%E5%8A%A0%E3%81%95%E3%82%8C%E3%82%8Bindex-php%E3%82%92%E5%A4%96%E3%81%97%E3%81%9F%E3%81%84%E5%8F%96%E3%82%8A%E9%99%A4%E3%81%8D%E3%81%9F%E3%81%84/
