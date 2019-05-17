@@ -11,7 +11,8 @@
 [gitコマンド集](gitコマンド集)  
 [Centosコマンド集](Centosコマンド集)  
 [テーブル名をつける際使っていけない予約語](https://dev.mysql.com/doc/refman/5.6/ja/reserved-words.html#reserved-words-5-6-C)  
-[codeigniter参考資料](codeigniter参考資料)
+[codeigniter参考資料](codeigniter参考資料)  
+[ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
 ***
 【STEP1】web開発の基礎学習  
 (0)paizaでhtml・css・php・sql入門の学習  
