@@ -1,9 +1,9 @@
-【事前準備】  
+### 【事前準備】  
 [学習の進め方](学習の進め方)    
 [ローカル環境を構築する(Win)](自分のPCにローカル環境を構築する-Windows)  
 [ローカル環境を構築する(Mac)](自分のPCにローカル環境を構築する-Mac)  
 [mysqllへユーザの登録](mysqlでユーザーの作成)  
-【参考資料】  
+### 【参考資料】  
 [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
 [Mysqlのindexについて](Mysqlのindexについて)  
 [トランザクションとは](トランザクションとは)  
@@ -14,9 +14,9 @@
 [codeigniter参考資料](codeigniter参考資料)  
 [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
 ***
-【STEP1】web開発の基礎学習  
-(0)paizaでhtml・css・php・sql入門の学習  
-(0.5)[関数ドリル](関数ドリル)
+### 【STEP1】web開発の基礎学習  
+1. paizaでhtml・css・php・sql入門の学習  
+1. [関数ドリル](関数ドリル)
 1. [応用1 フォーム制作](応用1-フォーム制作)
 1. [応用2 カレンダー制作](応用2-カレンダー制作)
 1. [応用3 ログイン制作](応用3-ログイン制作)
@@ -28,7 +28,7 @@
 1. [CentOsで環境構築](CentOsで環境構築)
 1. [上級編 APIを活用する](上級編-APIを活用する)
 
-【STEP2】  チーム開発  
+### 【STEP2】  チーム開発  
 1. paizaでgit入門を学習
 1. [ローカルにgitを入れる](ローカルにgitを入れる)
 1. gitシュミレーション
@@ -37,4 +37,4 @@
 [設計書テンプレート](https://drive.google.com/open?id=1fLJz_PHgzFu5GiJAmxQ6SsY1brDBO0aD)
 
 
-【STEP3】自主制作
+### 【STEP3】自主制作
