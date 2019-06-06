@@ -17,6 +17,7 @@
 ### 【STEP1】web開発の基礎学習  
 1. paizaでhtml・css・php・sql入門の学習  
 1. [関数ドリル](関数ドリル)
+1. [SQLドリル](https://sqlbolt.com/lesson/select_queries_introduction)
 1. [応用1 フォーム制作](応用1-フォーム制作)
 1. [応用2 カレンダー制作](応用2-カレンダー制作)
 1. [応用3 ログイン制作](応用3-ログイン制作)
