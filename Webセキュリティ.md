@@ -10,6 +10,11 @@
 
 ## クロスサイトスクリプティング
 XSSはスクリプト攻撃と同様にサイト訪問者に対してjavascriptやVBScriptを実行させる攻撃方法。
+スクリプト攻撃と違うのが攻撃対象とは異なるサイトやメールなど間接的な手段を介して悪意あるコードを実行させる点です。
+
+### 対策方法
+関数を使い、出力時にタグの無効化をする。  
+関数名：[htmlspecialchars](https://www.php.net/manual/ja/function.htmlspecialchars.php)
 
 ## クロスサイトリクエストフォージェリ
 ## SQLインジェクション
