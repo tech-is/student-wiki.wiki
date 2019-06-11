@@ -42,16 +42,6 @@ Active Record クラスを利用する。[Active Record](http://codeigniter.osdn
 codeigniterではセッションを安全に使用する為に以下のencryption_keyを設定します。
 [encryption_key設定](http://www.ci-guide.info/practical/library/encrypt/)
 
-## メールの第三中継
-## 変数汚染攻撃
-## nullバイト攻撃
-## ディレクトリトラバーサル
-## eval攻撃
-## ファイルアップロード攻撃
-## インクルード攻撃
-## パス・ディスクロージャ
-## コマンド実行攻撃
-## サーバ設定での脆弱性
 ## サーバにも影響するランサムウェア
 
 
