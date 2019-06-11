@@ -37,13 +37,11 @@ Active Record クラスを利用する。[Active Record](http://codeigniter.osdn
 使わない場合は $this->db->escape()　を利用する。  
 例：$query = $this->db->query("SELECT * FROM post WHERE id = {$this->db->escape($id)}");
 
-## セッション固定攻撃
+## セッション固定攻撃・セッションハイジャック
 任意のセッションIDを強制的に利用させるのがセッション固定攻撃です。 
 codeigniterではセッションを安全に使用する為に以下のencryption_keyを設定します。
 [encryption_key設定](http://www.ci-guide.info/practical/library/encrypt/)
 
-## セッションハイジャック
-## HTTPヘッダインジェクション
 ## メールの第三中継
 ## 変数汚染攻撃
 ## nullバイト攻撃
@@ -55,12 +53,6 @@ codeigniterではセッションを安全に使用する為に以下のencryptio
 ## コマンド実行攻撃
 ## サーバ設定での脆弱性
 ## サーバにも影響するランサムウェア
-
-
-
-
-
-
 
 
 
