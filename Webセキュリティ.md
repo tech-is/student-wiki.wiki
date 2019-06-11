@@ -30,7 +30,18 @@ codeigniter/application/config/config.php で以下の行を変更すると自�
 $config['csrf_protection'] = TRUE;
 
 ## SQLインジェクション
+SQLインジェクションはデータベースに対する命令文に対して意図しない命令を挿入する事で、データベースに保存されているデータを改ざんしたり盗み出したりする攻撃方法です。
+
+### 対策方法(codeigniterの場合)
+Active Record クラスを利用する。[Active Record](http://codeigniter.osdn.jp/kenji/ci-ja/user_guide_ja/database/active_record.html)  
+使わない場合は $this->db->escape()　を利用する。  
+例：$query = $this->db->query("SELECT * FROM post WHERE id = {$this->db->escape($id)}");
+
 ## セッション固定攻撃
+任意のセッションIDを強制的に利用させるのがセッション固定攻撃です。 
+codeigniterではセッションを安全に使用する為に以下のencryption_keyを設定します。
+[encryption_key設定](http://www.ci-guide.info/practical/library/encrypt/)
+
 ## センションハイジャック
 ## HTTPヘッダインジェクション
 ## メールの第三中継
