@@ -1,2 +1,2 @@
-（１）Laravelを自分のPCにインスト－ル  
-（２）今まで作ったものを１つ選びlaravelに移行しましょう。
+（１）Codeignighterを自分のPCにインスト－ル  (Laravelはやめました)
+（２）今まで作ったものを全てCodeignighterで作り直します。
