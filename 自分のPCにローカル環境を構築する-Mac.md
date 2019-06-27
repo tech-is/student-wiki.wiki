@@ -55,9 +55,6 @@ brew services start httpd
 
 [http://localhost:8080/](http://localhost:8080/) にアクセスして「It works!」と表示されることを確認します。
 
-> ポート番号を80にするには、サーバーを`sudo`付きで起動する必要があります。  
-> 変更する場合の設定方法は「apache ポート番号」でググって調べてみましょう。
-
 ### mysqlのインストール
 
 ```
@@ -83,7 +80,7 @@ MySQL公式のGUIクライアントツールです。
 [ダウンロードサイト](https://dev.mysql.com/downloads/workbench/)から入手してインストールします。  
 
 > アカウント作成を求められますが「No thanks, just start my download.」をクリックすると作らずに入手できます。
-> 使い方は「MySQL Workbench 使い方」などでググって調べてみましょう。
+> 使い方は「MySQL Workbench 使い方」などでググって調べみてください。
 
 ### phpファイルの作成・編集
 
