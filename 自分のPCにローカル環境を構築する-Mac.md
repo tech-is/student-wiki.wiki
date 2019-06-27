@@ -6,12 +6,6 @@
 xcode-select --install
 ```
 
-### Homebrewのインストール
-
-```
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-
 ### Visual Studio Codeのインストール
 
 1. [Visual Studio Codeのサイト](https://code.visualstudio.com/)の「Download for Mac」でダウンロードしてインストールします
@@ -20,6 +14,12 @@ xcode-select --install
 echo 'export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"' >> ~/.bash_profile
 ```
 3. 変更を反映させるために、ターミナルを再起動します
+
+### Homebrewのインストール
+
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 ### phpのインストール
 
