@@ -15,6 +15,7 @@
 1. [Webセキュリティ](Webセキュリティ)  
 1. [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
 1. [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
+1. [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
 1. [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
 
 ***
