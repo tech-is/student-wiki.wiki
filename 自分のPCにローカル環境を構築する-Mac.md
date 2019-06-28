@@ -101,7 +101,7 @@ MySQL公式のGUIクライアントツールです。
 ```
 code /usr/local/var/www
 ```
-- 例1）[http://localhost/test1.php](http://localhost/hoge.php) でアクセス可能なページを作成
+- 例1）[http://localhost/hoge.php](http://localhost/hoge.php) でアクセス可能なページを作成
   ```
   code  /usr/local/var/www/hoge.php
   ```
