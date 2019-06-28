@@ -38,6 +38,18 @@ brew install httpd
 code /usr/local/etc/httpd/httpd.conf 
 ```
 
+以下の変更を行います。
+```diff
+- Listen 8080
++ Listen 80
+```
+```diff
+  <IfModule dir_module>
+-     DirectoryIndex index.html
++     DirectoryIndex index.html index.php
+  </IfModule>
+```
+
 末尾に以下を追加します。
 ```
 ServerName localhost
@@ -53,7 +65,7 @@ LoadModule php7_module /usr/local/opt/php/lib/httpd/modules/libphp7.so
 brew services start httpd
 ```
 
-[http://localhost:8080/](http://localhost:8080/) にアクセスして「It works!」と表示されることを確認します。
+[http://localhost/](http://localhost/) にアクセスして「It works!」と表示されることを確認します。
 
 ### mysqlのインストール
 
@@ -89,3 +101,24 @@ MySQL公式のGUIクライアントツールです。
 ```
 code /usr/local/var/www
 ```
+- 例1）[http://localhost/test1.php](http://localhost/hoge.php) でアクセス可能なページを作成
+  ```
+  code  /usr/local/var/www/hoge.php
+  ```
+  以下を入力し保存し、アクセスする。
+  ```
+  <?php
+  phpinfo();
+  ?>
+  ```
+- 例2）[http://localhost/test/fuga.php](http://localhost/test/fuga.php) でアクセス可能なページを作成
+  ```
+  mkdir /usr/local/var/www/test
+  code  /usr/local/var/www/test/fuga.php
+  ```
+  以下を入力し保存し、アクセスする。
+  ```
+  <?php
+  phpinfo();
+  ?>
+  ```
