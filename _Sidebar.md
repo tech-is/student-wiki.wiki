@@ -41,4 +41,8 @@
 [設計書テンプレート](https://drive.google.com/open?id=1fLJz_PHgzFu5GiJAmxQ6SsY1brDBO0aD)
 
 
-### 【STEP3】自主制作
+### 【STEP3】自主制作(ポートフェリオ)
+1. サーバ環境構築
+1. ドメイン取得＆設定
+1. ワードプレス構築
+1. ポートフェリオ制作
