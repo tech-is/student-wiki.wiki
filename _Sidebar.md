@@ -16,6 +16,8 @@
 1. [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
 1. [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
 1. [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
+1. [フレームワークとは]()  
+
 ***
 ### 【STEP1】web開発の基礎学習  
 1. paizaでhtml・css・php・sql入門の学習  
