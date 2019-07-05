@@ -5,6 +5,7 @@
 - [mysqllへユーザの登録](mysqlでユーザーの作成)  
 ### 【参考資料】  
 - [PHP初心者向け解説](https://gray-code.com/php/)  
+- [CSS初心者向け解説](https://gray-code.com/html_css/)  
 - [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
 - [Mysqlのindexについて](Mysqlのindexについて)  
 - [トランザクションとは](トランザクションとは)  
