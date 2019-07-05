@@ -18,6 +18,6 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 * 配列（４）  
 馬(key)をアイエウオ順でソートして出力せよ  
   
-* 配列（４）  
+* 配列（５）  
 馬(key)をランダムでソートして出力せよ  
   
