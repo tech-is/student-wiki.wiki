@@ -56,3 +56,8 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 * 文字列（４）
 小数点下二桁にして表示せよ(3.14に)  
 `$str = "3.14149265461841";`
+
+* 自作関数＆スクレイピング
+echo maxkion();
+とすると愛媛の今日の最高気温を出す
+https://coinbaby8.com/weather-info-in-homepage.html 
