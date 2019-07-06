@@ -47,3 +47,8 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 全角アルファベットを半角アルファベットへ変換
 この文字列の中に「dog」という文字列があるか検索  
 `$str = "This is ＣＡＴ.";`
+
+* 文字列（３）
+これらの文字数を表示せよ  
+$str1 = "This is test string.";
+$str2 = "これはテスト用の文字列です。";
