@@ -50,5 +50,9 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 
 * 文字列（３）
 これらの文字数を表示せよ  
-$str1 = "This is test string.";
-$str2 = "これはテスト用の文字列です。";
+`$str1 = "This is test string.";  `
+`$str2 = "これはテスト用の文字列です。";  `
+
+* 文字列（３）
+小数点下二桁にして表示せよ(3.14に)
+`$str = "3.14149265461841";`
