@@ -53,6 +53,6 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 `$str1 = "This is test string.";  `
 `$str2 = "これはテスト用の文字列です。";  `
 
-* 文字列（３）
+* 文字列（４）
 小数点下二桁にして表示せよ(3.14に)  
 `$str = "3.14149265461841";`
