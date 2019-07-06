@@ -39,3 +39,10 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 `"炭水化物" => array("ごはん","パン","パスタ","")`  
 `);`  
 
+* 文字列（１）
+`$str = 'my dog is very pretty. dog is really cute.';`  
+この文字列の中に「dog」という文字列があるかpreg_matchを使って検索せよ
+
+* 文字列（２）
+全角アルファベットを半角アルファベットへ変換
+この文字列の中に「dog」という文字列があるか検索
