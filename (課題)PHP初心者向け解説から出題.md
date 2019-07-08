@@ -1,7 +1,7 @@
 * 配列（１）　
 これを配列にして画面に出力せよ  
 http://imai.ashitaha.com/~hikawadai/uma11-2.php  
-（牡馬の部分はいらない）  
+（牡馬は配列に加えない）  
   
 * 配列（２）  
 関数を使って配列（１）で作成した配列を上書きせよ  
@@ -64,5 +64,5 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 
 * 自作関数＆スクレイピング  
 echo maxkion();
-とすると愛媛の今日の最高気温を出す
+とすると愛媛の今日の最高気温を出す  
 https://coinbaby8.com/weather-info-in-homepage.html 
