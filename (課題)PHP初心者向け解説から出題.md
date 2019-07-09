@@ -82,13 +82,13 @@ https://coinbaby8.com/weather-info-in-homepage.html
 mb_send_mailの関数を使ってメールを送信せよ　　
 info@yumenoya.net　にメールください。
 
-* データベース （１）ネットショッピングを想定  
+* データベース （１）CRMを想定  
 ※codeigniter・PDOどちらでもいいです。    
-下記顧客テーブルを作成し、PHPで会員一覧を呼び出し表示せよ。  
+下記顧客テーブルを作成し、PHPで会員一覧を登録日順に呼び出し表示せよ。  
 (削除した会員は除く)  
-
 ![image](https://user-images.githubusercontent.com/49708888/60861086-21d3ec00-a254-11e9-9ec5-c7432977a3d4.png)
   
+* データベース （２）  
 
 
   
