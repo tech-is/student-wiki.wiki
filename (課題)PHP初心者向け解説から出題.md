@@ -60,9 +60,10 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 * 文字列（５）  
 文字列を置き換える  
 `$str = "[NAME]様 いつもご利用ありがとうございます。";`  
-の[NAME]を植松に変える。  
+の変数$strの[NAME]を植松に変える。  
 
 * 自作関数＆スクレイピング  
 echo maxkion();
 とすると愛媛の今日の最高気温を出す  
+maxkion('香川')とかにしたら香川の最高気温が出力できれば便利
 https://coinbaby8.com/weather-info-in-homepage.html 
