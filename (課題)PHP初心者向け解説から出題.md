@@ -84,7 +84,11 @@ info@yumenoya.net　にメールください。
 
 * データベース （１）ネットショッピングを想定
 ※codeigniter・PDOどちらでもいいです。  
-下記テーブルを作成し、PHPから中身を呼び出し表示せよ。  
+下記顧客テーブルを作成し、PHPで会員一覧を呼び出し表示せよ。  
+(削除した会員は除く)  
+
+![image](https://user-images.githubusercontent.com/49708888/60861086-21d3ec00-a254-11e9-9ec5-c7432977a3d4.png)
+  
 
 
   
