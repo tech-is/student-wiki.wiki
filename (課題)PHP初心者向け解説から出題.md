@@ -50,7 +50,7 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 
 * 文字列（３）  
 これらの文字数を表示せよ  
-`$str1 = "This is test string.";  `
+`$str1 = "This is test string.";  `  
 `$str2 = "これはテスト用の文字列です。";  `
 
 * 文字列（４）  
