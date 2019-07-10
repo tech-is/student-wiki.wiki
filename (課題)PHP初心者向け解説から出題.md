@@ -78,10 +78,6 @@ https://coinbaby8.com/weather-info-in-homepage.html
 * 日付（３）
 西暦から和暦に変換する関数作って使用し画面に表示せよ
 
-* メール（１）
-mb_send_mailの関数を使ってメールを送信せよ　　
-info@yumenoya.net　にメールください。
-
 * データベース （１）CRMを想定  
 ※codeigniter・PDOどちらでもいいです。    
 ユーザーテーブルを作成し、10件ほどデータを入れた後PHPでユーザー一覧を登録日順に呼び出し表示せよ。  
