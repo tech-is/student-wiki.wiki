@@ -5,8 +5,21 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 **https://www.apachefriends.org/jp/index.html**  
 
 ### Visual Studio Codeのインストール
-
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
+
+> [日本語化]  
+> https://qiita.com/ntkgcj/items/e77331932c7983dea830  
+> [自動保存]  
+> https://notti-blog.com/entry/vscode-auto-save/  
+> [自動的にクオーテーション等がつくのをやめる]  
+> https://qiita.com/12345/items/f10cca3cbfe4ba2f05f8  
+> [空白表示]  
+> https://qiita.com/satokaz/items/cb45d82f6f8f1e24c0d6  
+> [その他おすすめプラグイン]  
+> https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234  
+
+あとはお好みでどうぞ！  
+僕は結構色変えたりしてます。
 
 ### MySQL Workbenchのインストール
 
