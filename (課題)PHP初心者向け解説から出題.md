@@ -126,6 +126,10 @@ PODEROSAをインストールして下記にアクセスしよう
 index.phpを（４）で作ったディレクトリに移動させよ
 
 * SSH道場（５）
+ディレクトリをtarコマンドで圧縮せよ
+
+* SSH道場（６）
+tarコマンドで圧縮したファイルをtarで解凍せよ
 
 * Vim道場&PHP演習（１）  
 [基本的なコマンド](https://qiita.com/object1985/items/2cd194c3f5d0bbd59a3b)
