@@ -113,6 +113,7 @@ PODEROSAをインストールして下記にアクセスしよう
 練習用サーバ　接続IP:157.7.209.107 ＩＤ：vimmer PASS:vimmerpass
 
 * SSH道場（２）
+まずは熟読[unixコマンド](https://techacademy.jp/magazine/6406)  
 /var/www/vimmer にcdコマンドで移動しよう
 
 * SSH道場（３）
