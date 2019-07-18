@@ -108,5 +108,10 @@ https://gray-code.com/php/security-of-php/
 MPDFを使ってテーブルで表を作りそれをPDF化して表示せよ
 
 * SSH道場（１）
-* Vim道場&PHP演習（１）　　
+PODEROSAをインストールして下記にアクセスしよう  
+[PODEROSA](https://ja.poderosa-terminal.com/)  
+練習用サーバ　接続IP:157.7.209.107 ＩＤ：vimmer PASS:vimmerpass
+
+* Vim道場&PHP演習（１）  
 [基本的なコマンド](https://qiita.com/object1985/items/2cd194c3f5d0bbd59a3b)
+これをもとに
