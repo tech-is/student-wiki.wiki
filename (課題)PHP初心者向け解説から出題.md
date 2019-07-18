@@ -114,4 +114,6 @@ PODEROSAをインストールして下記にアクセスしよう
 
 * Vim道場&PHP演習（１）  
 [基本的なコマンド](https://qiita.com/object1985/items/2cd194c3f5d0bbd59a3b)
-これをもとに
+これをもとに  
+[PHP演習](http://www.kanda-it-school.com/sample/php/seminar/php_seminar_sample_code/index.php)  
+これをvi使って丸コピでいいので再現せよ
