@@ -135,5 +135,5 @@ tarコマンドで圧縮したファイルをtarで解凍せよ
 * Vim道場&PHP演習（１）  
 [基本的なコマンド](https://qiita.com/object1985/items/2cd194c3f5d0bbd59a3b)
 これをもとに  
-[PHP演習](http://www.kanda-it-school.com/sample/php/seminar/php_seminar_sample_code/index.php)  
-これをvi使って丸コピでいいので再現せよ
+[PHP演習](https://sole-color-blog.com/blog/49/)  
+これをvi使って丸コピで再現せよ
