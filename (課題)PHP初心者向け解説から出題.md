@@ -136,3 +136,7 @@ tarコマンドで圧縮したファイルをtarで解凍せよ
 [基本的なコマンド](https://qiita.com/object1985/items/2cd194c3f5d0bbd59a3b)
 これをもとに[PHP演習](https://sole-color-blog.com/blog/49/)  
 これをvi使って丸コピで再現せよ  
+
+* Vim道場（２）
+上記サーバに接続しvimtutorを起動し チュートリアルをやろう  
+https://qiita.com/y-temp4/items/3032d22cb5cc6ae3117a
