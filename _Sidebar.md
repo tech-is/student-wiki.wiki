@@ -22,7 +22,8 @@
 - [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
 - [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
 - [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
-- [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)
+- [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
+- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
 
 ***
 ### 【STEP1】web開発の基礎学習  
