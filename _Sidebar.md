@@ -76,3 +76,4 @@
 - [[LINUX定期実行(cron)]]
 - [[システム関係の問屋]]
 - [[システムのテスト]]
+- [VPSとは](https://vps.sakura.ad.jp/guide/)
