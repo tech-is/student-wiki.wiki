@@ -25,14 +25,6 @@ http://imai.ashitaha.com/~hikawadai/uma11-2.php
 * 配列（７）  
 配列を繰り返し構文(for・foeach)でまわして画面に出力せよ(全部) 
 
-* 配列（８）  
-この果物の配列からランダムに要素を取り出して出力せよ  
-`$text = array(`  
-`"果物" => array("リンゴ","みかん","イチゴ","スイカ"),`  
-`"野菜" => array("キャベツ","人参","大根","セロリ"),`  
-`"炭水化物" => array("ごはん","パン","パスタ","")`  
-`);`  
-
 * 文字列（１）  
 `$str = 'my dog is very pretty. dog is really cute.';`  
 この文字列の中に「dog」という文字列があるかpreg_matchを使って検索せよ
