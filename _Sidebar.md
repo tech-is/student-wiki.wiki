@@ -31,6 +31,8 @@
 1. paizaでhtml・css・php・sql入門の学習  
 1. [関数ドリル](関数ドリル)
 1. [SQLドリル](https://sqlbolt.com/lesson/select_queries_introduction)
+1. 補足：ドットインストールや[graycode](https://gray-code.com/php/)も並行して勉強
+1. [応用0 ひとこと掲示板](https://gray-code.com/php/make-the-board-vol1/)
 1. [応用1 フォーム制作](応用1-フォーム制作)
 1. [応用2 カレンダー制作](応用2-カレンダー制作)
 1. [応用3 ログイン制作](応用3-ログイン制作)
