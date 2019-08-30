@@ -20,3 +20,5 @@ https://www.kagoya.jp/howto/webhomepage/chrome-ssl/
 https://www.kagoya.jp/howto/webhomepage/lets-encrypt/  
   
 自分でWebサービスを作って公開する場合は必ず設定してください。  
+ロリポップではこちら  
+https://webdesign-ginou.com/rolipop-ssl
