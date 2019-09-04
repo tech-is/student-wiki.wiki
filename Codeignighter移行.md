@@ -24,6 +24,6 @@ MVCモデルとは、役割ごとにModel, View, Controllerに分割してコー
 ![image](https://user-images.githubusercontent.com/49708888/60318428-f4fb1b80-99ad-11e9-9ed1-680aa3886fb1.png)
 
 ### 早速Codeignighterを自分のPCにインストールしてみよう
-1. Codeignighterを自分のPCにダウンロード
+1. Codeignighterを自分のPCにダウンロード ここ→https://codeigniter.com/
 1. (codeigniter参考資料)[codeigniter参考資料]を参考に設定を行う。
 1. 今まで作ったものを全てCodeignighterで作り直します。
