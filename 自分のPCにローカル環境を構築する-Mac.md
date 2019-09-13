@@ -1,3 +1,5 @@
+MAMP版 https://qiita.com/kuro-wassan/items/1cb32995acc07a4b4cc6
+
 ターミナルを起動して以下のインストールを行います。
 
 ### XCode Command Line Toolsのインストール
