@@ -18,7 +18,7 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 > [その他おすすめプラグイン]  
 > https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234  
 
-***森さんおススメVScodeプラグイン
+###森さんおススメVScodeプラグイン
 >【Japanese Language Pack for Visual Studio Code】
 >VSCodeを日本語化してくれます
 >https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja
