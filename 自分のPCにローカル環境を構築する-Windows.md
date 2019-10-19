@@ -18,6 +18,25 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 > [その他おすすめプラグイン]  
 > https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234  
 
+***森さんおススメVScodeプラグイン
+>【Japanese Language Pack for Visual Studio Code】
+>VSCodeを日本語化してくれます
+>https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja
+>【Bracket Pair Colorizer 2】
+>対応するカッコ「 ()  {}  」などに縦横線のハイライトを表示してくれます。
+>if文とか大量に使うときにどこがどこで閉じているかわかりやすくなって便利です。
+>https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer-2
+>【Indent Rainbow】
+>インデントの階層を色付きで分かりやすくしてくれます。
+>https://marketplace.visualstudio.com/items?itemName=oderwat.indent-rainbow
+>【PHP IntelliSense】
+>PHPを書くときにインテリセンス(コードの補完)をしてくれるので関数名を一々最後まで打たなくてよくなります。
+>https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense
+>【Live Share】
+>他の人と一緒に1つのコードを書くことができるようになります。
+>使うにはMicrosoftアカウントかGitHubアカウントが必要になります。
+>https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare
+
 あとはお好みでどうぞ！  
 僕は結構色変えたりしてます。
 
