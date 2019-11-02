@@ -1,1 +1,1 @@
-* ログイン：https://tomo-lifeblog.com/resister-login-function-codeigniter
+* 会員登録からログイン：https://tomo-lifeblog.com/resister-login-function-codeigniter
