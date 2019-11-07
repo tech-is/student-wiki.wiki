@@ -4,6 +4,11 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 こちらをインストールしてください。  
 **https://www.apachefriends.org/jp/index.html**  
 
+### xdebugのインストール
+PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
+その原因を特定するためにデバッグという作業を行うのですが、PHPをデバックするにはxDebugというPHPの拡張機能を入れる必要があります。  
+参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db
+
 ### Visual Studio Codeのインストール
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
 
@@ -18,7 +23,7 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 > [その他おすすめプラグイン]  
 > https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234  
 
-###森さんおススメVScodeプラグイン
+### 森さんおススメVScodeプラグイン
 >【Japanese Language Pack for Visual Studio Code】  
 >VSCodeを日本語化してくれます  
 >https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja  
