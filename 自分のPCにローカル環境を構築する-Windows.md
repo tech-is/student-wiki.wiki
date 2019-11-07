@@ -39,11 +39,3 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 
 あとはお好みでどうぞ！  
 僕は結構色変えたりしてます。
-
-### MySQL Workbenchのインストール
-
-MySQL公式のGUIクライアントツールです。  
-[ダウンロードサイト](https://dev.mysql.com/downloads/workbench/)から入手してインストールします。  
-
-> アカウント作成を求められますが「No thanks, just start my download.」をクリックすると作らずに入手できます。
-> 使い方は「MySQL Workbench 使い方」などでググって調べてみましょう。
