@@ -7,8 +7,8 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 ### xdebugのインストール
 PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
 その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグを行うにはxDebugというPHPの拡張機能を入れる必要があります。  
-参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db
-を見ながら行うのですが自分でやるのが難しい方はわかる人に入れ方を教えてもらった方がいいかもしれません。
+参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db  
+を見ながら行うのですが自分でやるのが難しい方はわかる人に入れ方を教えてもらって下さい。
 
 ### Visual Studio Codeのインストール
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
