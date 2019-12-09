@@ -1,3 +1,4 @@
+***
 ### 【事前準備】  
 - [学習の進め方](学習の進め方)    
 - [ローカル環境構築(Win)](自分のPCにローカル環境を構築する-Windows)  
@@ -66,6 +67,7 @@
 - [[codeigniterサンプルコード]]
 - [[基礎課題１－１（HTML CSS）]]
 
+***
 ### 【参考資料】  
 - [PHP初心者向け解説](https://gray-code.com/php/)  
 - [[(課題)PHP初心者向け解説から出題]]  
@@ -86,3 +88,4 @@
 - [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
 - [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v3)
 - [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
+***
