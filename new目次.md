@@ -5,27 +5,6 @@
 - [mysqllへユーザの登録](mysqlでユーザーの作成)  
 - [[mysqllの文字コードをUTF8に]]  
 
-### 【参考資料】  
-- [PHP初心者向け解説](https://gray-code.com/php/)  
-- [[(課題)PHP初心者向け解説から出題]]  
-- [CSS初心者向け解説](https://gray-code.com/html_css/)  
-- [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
-- [Mysqlのindexについて](Mysqlのindexについて)  
-- [トランザクションとは](トランザクションとは)  
-- [ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
-- [gitコマンド集](gitコマンド集)  
-- [Centosコマンド集](Centosコマンド集)  
-- [テーブル名をつける際使っていけない予約語](https://dev.mysql.com/doc/refman/5.6/ja/reserved-words.html#reserved-words-5-6-C)  
-- [codeigniter参考資料](codeigniter参考資料)  
-- [Webセキュリティ](Webセキュリティ)  
-- [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
-- [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
-- [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
-- [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
-- [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
-- [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v3)
-- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
-
 ***
 ### 【STEP1】web開発の基礎学習  
 1. paizaでhtml・css・php・sql入門の学習  
@@ -83,3 +62,24 @@
 - [[見積り方法]]
 - [[codeigniterサンプルコード]]
 - [[基礎課題１－１（HTML CSS）]]
+
+### 【参考資料】  
+- [PHP初心者向け解説](https://gray-code.com/php/)  
+- [[(課題)PHP初心者向け解説から出題]]  
+- [CSS初心者向け解説](https://gray-code.com/html_css/)  
+- [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
+- [Mysqlのindexについて](Mysqlのindexについて)  
+- [トランザクションとは](トランザクションとは)  
+- [ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
+- [gitコマンド集](gitコマンド集)  
+- [Centosコマンド集](Centosコマンド集)  
+- [テーブル名をつける際使っていけない予約語](https://dev.mysql.com/doc/refman/5.6/ja/reserved-words.html#reserved-words-5-6-C)  
+- [codeigniter参考資料](codeigniter参考資料)  
+- [Webセキュリティ](Webセキュリティ)  
+- [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
+- [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
+- [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
+- [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
+- [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
+- [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v3)
+- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
