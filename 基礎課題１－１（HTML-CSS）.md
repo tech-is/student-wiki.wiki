@@ -1,5 +1,5 @@
-### １－１－１．自己紹介ページの作成（HTML）（難易度：★☆☆☆☆）
-* paizaラーニング「HTML/CSS入門編」の実施してください。
+### １－１－１．paizaラーニング「HTML/CSS入門編」（難易度：★☆☆☆☆）
+* paizaラーニング「HTML/CSS入門編」を実施してください。
     - URL：[https://paiza.jp/for_teams](https://paiza.jp/for_teams)
 
 ### １－１－２．自己紹介ページの作成（HTML）（難易度：★★☆☆☆）
