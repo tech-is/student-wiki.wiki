@@ -8,7 +8,12 @@
 
 ***
 ### 【STEP1】web開発の基礎学習  
-1. paizaでhtml・css・php・sql入門の学習  
+1. [[基礎課題１－１（HTML CSS）]]
+1. [[基礎課題１－２（PHP）]]
+1. [[基礎課題１－３（JavaScript）]]
+1. [[基礎課題１－４（SQL）]]
+1. [[基礎課題１－５（セキュリティ）]]
+1. [[基礎課題１－６（デザイン）]]
 1. [関数ドリル](関数ドリル)
 1. [SQLドリル](https://sqlbolt.com/lesson/select_queries_introduction)
 1. 補足：ドットインストールや[graycode](https://gray-code.com/php/)も並行して勉強
