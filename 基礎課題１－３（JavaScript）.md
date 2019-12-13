@@ -15,6 +15,6 @@
 * ボタンを作成し、クリックすると小窓を出現させてください。
     - 例：http://amenti.usamimi.info/windowopen.html
 
-### １－３－５．任意の場所に文字表示（難易度：★★★☆☆）
+### １－３－５．任意の場所に文字表示（難易度：★★☆☆☆）
 * 任意の場所に文字を表示させてください 
     - 例：http://www9.plala.or.jp/oyoyon/html/script/inner.html
