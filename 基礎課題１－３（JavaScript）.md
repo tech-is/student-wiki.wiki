@@ -18,3 +18,7 @@
 ### １－３－５．任意の場所に文字表示（難易度：★★☆☆☆）
 * 任意の場所に文字を表示させてください 
     - 例：http://www9.plala.or.jp/oyoyon/html/script/inner.html
+
+### 【参考資料】  
+- [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v3)
+- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
