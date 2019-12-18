@@ -6,3 +6,9 @@
 * 下記URLのLessonを実施してください。
     - SQLBolt：[https://sqlbolt.com/lesson/select_queries_introduction](https://sqlbolt.com/lesson/select_queries_introduction)
     - 日本語訳：[https://qiita.com/koshian2/items/c7a241caaa756663581b](https://qiita.com/koshian2/items/c7a241caaa756663581b)
+
+### 【参考資料】  
+- [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
+- [Mysqlのindexについて](Mysqlのindexについて)  
+- [トランザクションとは](トランザクションとは)  
+- [テーブル名をつける際使っていけない予約語](https://dev.mysql.com/doc/refman/5.6/ja/reserved-words.html#reserved-words-5-6-C)  
