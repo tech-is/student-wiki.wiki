@@ -35,3 +35,6 @@
 
  - テンプレート等を活用してもOKです。
     - 参考：[http://websae.net/responsive-template-20171001/#point09](http://websae.net/responsive-template-20171001/#point09)
+
+### 【参考資料】  
+- [CSS初心者向け解説](https://gray-code.com/html_css/)  
