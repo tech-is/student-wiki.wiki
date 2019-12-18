@@ -44,3 +44,6 @@
 (リサイズはこちら：https://codeigniter.jp/user_guide/3/libraries/image_lib.html)  
 * １－２－７－２　画像系２
     - 上記のアップロードされたファイルの拡張子を取得して表示させてください。
+
+### 【参考資料】  
+- [PHP初心者向け解説](https://gray-code.com/php/)  
