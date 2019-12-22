@@ -21,7 +21,5 @@
 
 ### 【参考資料】  
 - paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
-    -  [ドットインストール（はじめてのHTML）](https://dotinstall.com/lessons/basic_html_v5)  
-    -  [ドットインストール（はじめてのCSS）](https://dotinstall.com/lessons/basic_css_v5)  
-- [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v4)
-- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
+    -  [ドットインストール（はじめてのJavaScript）](https://dotinstall.com/lessons/basic_javascript_v4)  
+    -  [ドットインストール（jquery入門）](https://dotinstall.com/lessons/basic_jquery_v2)  
