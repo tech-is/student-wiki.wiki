@@ -59,4 +59,5 @@
 
 
 ### 【参考資料】  
-- [PHP初心者向け解説](https://gray-code.com/php/)  
+- 下記URLでもPHPのことがまとめられているので、ご活用ください！
+    - [PHP初心者向け解説](https://gray-code.com/php/)  
