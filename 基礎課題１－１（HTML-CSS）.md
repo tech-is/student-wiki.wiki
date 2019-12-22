@@ -37,4 +37,8 @@
     - 参考：[http://websae.net/responsive-template-20171001/#point09](http://websae.net/responsive-template-20171001/#point09)
 
 ### 【参考資料】  
-- [CSS初心者向け解説](https://gray-code.com/html_css/)  
+- paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
+    -  [ドットインストール（はじめてのHTML）](https://dotinstall.com/lessons/basic_html_v5)  
+    -  [ドットインストール（はじめてのCSS）](https://dotinstall.com/lessons/basic_css_v5)  
+- 下記URLでもCSSのことがまとめられているので、ご活用ください！
+    -  [CSS初心者向け解説](https://gray-code.com/html_css/)  
