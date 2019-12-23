@@ -38,6 +38,8 @@
 
 ### 【参考資料】  
 - paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
+    -  [ドットインストール（HTML/CSSの学習環境を整えよう [Windows編]）](https://dotinstall.com/lessons/basic_pcsetup_win_v2)  
+    -  [ドットインストール（HTML/CSSの学習環境を整えよう [macOS編]）](https://dotinstall.com/lessons/basic_pcsetup_mac_v2)  
     -  [ドットインストール（はじめてのHTML）](https://dotinstall.com/lessons/basic_html_v5)  
     -  [ドットインストール（はじめてのCSS）](https://dotinstall.com/lessons/basic_css_v5)  
 - 下記URLでもCSSのことがまとめられているので、ご活用ください！
