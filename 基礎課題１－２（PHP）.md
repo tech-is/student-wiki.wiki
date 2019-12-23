@@ -59,5 +59,7 @@
 
 
 ### 【参考資料】  
+- paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
+    -  [ドットインストール（PHP入門）](https://dotinstall.com/lessons/basic_php_v2)  
 - 下記URLでもPHPのことがまとめられているので、ご活用ください！
     - [PHP初心者向け解説](https://gray-code.com/php/)  
