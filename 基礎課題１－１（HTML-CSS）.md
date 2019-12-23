@@ -42,5 +42,6 @@
     -  [ドットインストール（HTML/CSSの学習環境を整えよう [macOS編]）](https://dotinstall.com/lessons/basic_pcsetup_mac_v2)  
     -  [ドットインストール（はじめてのHTML）](https://dotinstall.com/lessons/basic_html_v5)  
     -  [ドットインストール（はじめてのCSS）](https://dotinstall.com/lessons/basic_css_v5)  
+    -  [ドットインストール（Visual Studio Code入門）](https://dotinstall.com/lessons/basic_vscode) 
 - 下記URLでもCSSのことがまとめられているので、ご活用ください！
     -  [CSS初心者向け解説](https://gray-code.com/html_css/)  
