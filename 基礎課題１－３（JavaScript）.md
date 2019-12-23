@@ -22,4 +22,5 @@
 ### 【参考資料】  
 - paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
     -  [ドットインストール（はじめてのJavaScript）](https://dotinstall.com/lessons/basic_javascript_v4)  
+    -  [ドットインストール（JavaScriptでおみくじを作ろう）](https://dotinstall.com/lessons/omikuji_js_v5)  
     -  [ドットインストール（jquery入門）](https://dotinstall.com/lessons/basic_jquery_v2)  
