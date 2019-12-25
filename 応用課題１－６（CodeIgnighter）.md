@@ -1,0 +1,37 @@
+### １－６－１．CodeIgnighterの概要（難易度：★★★☆☆）
+- 下記を参照し、CodeIgnighterの概要を理解しましょう。
+
+#### フレームワークとは？
+フレームワークとは、１から開発するのは大変なのである程度の基礎的な仕組みを作ってくれており、アプリ開発時にはそれに乗せるような形で実装をしていく事を可能とするツール群です。PHPのフレームワークもいっぱいあるのですが一番わかりやすいと思うフレームワーク、CodeIgnighterをTECH I.S.では採用しました。
+
+#### MVCモデル
+フレームワークはどのフレームワークも基本MVCモデルで構成されています。
+MVCモデルとは、役割ごとにModel, View, Controllerに分割してコーディングを行うモデルです。
+それぞれの役割は，
+
+* Model --> システムの中でビジネスロジックを担当する
+* View --> 表示や入出力といった処理をする
+* Controller --> ユーザーの入力に基づき，ModelとViewを制御する
+
+となっており、以下の図のような流れで処理します。  
+(※厳密にいうとMVC2モデル)
+
+![c351bee66a8db1316e2c277d444fd19c8b7210f8 2918 original](https://user-images.githubusercontent.com/49708888/59547582-0e4aa380-8f7c-11e9-8241-5e42c518cac9.png)
+
+#### フレームワークを使うメリット
+![image](https://user-images.githubusercontent.com/49708888/60318081-94b7aa00-99ac-11e9-88a3-2509f2af0af9.png)  
+あともう１点はこちら  
+![image](https://user-images.githubusercontent.com/49708888/60318312-85852c00-99ad-11e9-8bc7-4f0ac0783dec.png)
+
+#### TECH I.S.では多くあるフレームワークの中で一番簡単なCodeIgnighterを採用しました。
+![image](https://user-images.githubusercontent.com/49708888/60318428-f4fb1b80-99ad-11e9-9ed1-680aa3886fb1.png)
+
+### １－６－２．CodeIgnighter移行（難易度：★★★★★）
+- 早速CodeIgnighterを自分のPCにインストールし、今まで作ったプログラムをCodeIgnighterに置き換えてみましょう。
+1. CodeIgnighterを自分のPCにダウンロードしてください。
+    - URL：[https://codeigniter.com/](https://codeigniter.com/)
+1. 今まで作ったものをCodeIgnighterで作り直してみましょう。
+
+### 【参考資料】  
+- index.phpを取り除きたい場合は、下記を参照に設定の見直しを行ってください。
+    -  [codeigniter参考資料](codeigniter参考資料)  
