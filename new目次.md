@@ -24,22 +24,6 @@
 -  [[応用課題１－５（姓名判断プログラム）]]
 -  [[応用課題１－６（Codeignighter）]]
 
-#### 参考
-1. [関数ドリル](関数ドリル)
-1. [SQLドリル](https://sqlbolt.com/lesson/select_queries_introduction)
-1. 補足：ドットインストールや[graycode](https://gray-code.com/php/)も並行して勉強
-1. [応用0 ひとこと掲示板](https://gray-code.com/php/make-the-board-vol1/)
-1. [応用1 フォーム制作](応用1-フォーム制作)
-1. [応用2 カレンダー制作](応用2-カレンダー制作)
-1. [応用3 ログイン制作](応用3-ログイン制作)
-1. [応用4 会員一覧制作](応用4-会員一覧制作)
-1. [応用5][[姓名判断プログラム]]
-1. [応用５Codeignighter移行](Codeignighter移行)
-1. [デザイン制作](デザイン制作)
-1. [CentOsで環境構築](CentOsで環境構築)
-1. [上級編 APIを活用する](上級編-APIを活用する)
-1. [上級編 オープンソースを活用する](上級編-オープンソースを活用する)
-
 ***
 ### 【STEP2】  チーム開発  
 1. paizaでgit入門を学習
@@ -85,23 +69,12 @@
 
 ***
 ### 【参考資料】  
-- [PHP初心者向け解説](https://gray-code.com/php/)  
 - [[(課題)PHP初心者向け解説から出題]]  
-- [CSS初心者向け解説](https://gray-code.com/html_css/)  
-- [Mysqlの型の決め方](https://yakst.com/ja/posts/89)  
-- [Mysqlのindexについて](Mysqlのindexについて)  
-- [トランザクションとは](トランザクションとは)  
 - [ローカルPCへgit環境の作り方](ローカルにgitを入れる)   
 - [gitコマンド集](gitコマンド集)  
-- [Centosコマンド集](Centosコマンド集)  
-- [テーブル名をつける際使っていけない予約語](https://dev.mysql.com/doc/refman/5.6/ja/reserved-words.html#reserved-words-5-6-C)  
-- [codeigniter参考資料](codeigniter参考資料)  
-- [Webセキュリティ](Webセキュリティ)  
+- [Centosコマンド集](Centosコマンド集)     
 - [ライセンス形態](https://qiita.com/tukiyo3/items/58b8b3f51e9dc8e96886)  
 - [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
 - [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
 - [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
-- [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
-- [Javascript入門](https://dotinstall.com/lessons/basic_javascript_v3)
-- [jquery入門](https://dotinstall.com/lessons/basic_jquery_v2)  
 ***
