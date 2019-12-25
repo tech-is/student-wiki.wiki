@@ -1,21 +1,21 @@
-### １－３－１．paizaラーニング「JavaScript入門編」（難易度：★☆☆☆☆）
+### １－３－１．paizaラーニング「JavaScript入門編」（難易度：★☆☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * paizaラーニング「JavaScript入門編」を実施してください。
     - URL：[https://paiza.jp/for_teams](https://paiza.jp/for_teams)
 
-### １－３－２．アラート表示（難易度：★☆☆☆☆）
+### １－３－２．アラート表示（難易度：★☆☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * テキストボックスに名前を入力し、ボタンを押すと「・・・・さん、おはようございます！」とアラートで表示されてください。 
 
-### １－３－３．リダイレクト（難易度：★★☆☆☆）
+### １－３－３．リダイレクト（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * テキストボックスにURLを入力し、ボタンを押すとそのURLにリダイレクトさせるスクリプトを作成してください。
 
-### １－３－４．イベント処理（難易度：★★☆☆☆）
+### １－３－４．イベント処理（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * セレクトボックスを作成し、入力内容をかえたときに「・・・・を選びましたね」とアラートで表示されてください。
 
-### １－３－５．小窓処理（難易度：★★☆☆☆）
+### １－３－５．小窓処理（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * ボタンを作成し、クリックすると小窓を出現させてください。
     - 例：http://amenti.usamimi.info/windowopen.html
 
-### １－３－６．任意の場所に文字表示（難易度：★★☆☆☆）
+### １－３－６．任意の場所に文字表示（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 任意の場所に文字を表示させてください 
     - 例：http://www9.plala.or.jp/oyoyon/html/script/inner.html
 
