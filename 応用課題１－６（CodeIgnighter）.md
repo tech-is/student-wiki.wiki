@@ -26,11 +26,15 @@ MVCモデルとは、役割ごとにModel, View, Controllerに分割してコー
 #### TECH I.S.では多くあるフレームワークの中で一番簡単なCodeIgnighterを採用しました。
 ![image](https://user-images.githubusercontent.com/49708888/60318428-f4fb1b80-99ad-11e9-9ed1-680aa3886fb1.png)
 
-### １－６－２．CodeIgnighter移行（難易度：★★★★★）
-- 早速CodeIgnighterを自分のPCにインストールし、今まで作ったプログラムをCodeIgnighterに置き換えてみましょう。
-1. CodeIgnighterを自分のPCにダウンロードしてください。
+### １－６－２．CodeIgnighter環境構築（難易度：★★☆☆☆）
+- CodeIgnighterを自分のPCにダウンロードしてください。
     - URL：[https://codeigniter.com/](https://codeigniter.com/)
-1. 今まで作ったものをCodeIgnighterで作り直してみましょう。
+
+### １－６－３．CodeIgnighter移行（ひとこと掲示板）（難易度：★★★★☆）
+- 下記にCodeIgnighterの書籍等を参考にしながら、ひとこと掲示板をCodeIgnighterで作り直してみましょう。
+
+### １－６－４④．CodeIgnighter移行（その他）（難易度：★★★★★）
+- 今まで作ったものをCodeIgnighterで作り直してみましょう。
 
 ### 【参考資料】  
 - 下記にCodeIgnighterの書籍がありますのでご活用ください！
