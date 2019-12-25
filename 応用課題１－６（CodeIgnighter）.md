@@ -31,9 +31,9 @@ MVCモデルとは、役割ごとにModel, View, Controllerに分割してコー
     - URL：[https://codeigniter.com/](https://codeigniter.com/)
 
 ### １－６－３．CodeIgnighter移行（ひとこと掲示板）（難易度：★★★★☆）
-- 下記にCodeIgnighterの書籍等を参考にしながら、ひとこと掲示板をCodeIgnighterで作り直してみましょう。
+- 下記のCodeIgnighter書籍等を参考にしながら、ひとこと掲示板をCodeIgnighterで作り直してみましょう。
 
-### １－６－４④．CodeIgnighter移行（その他）（難易度：★★★★★）
+### １－６－４．CodeIgnighter移行（その他）（難易度：★★★★★）
 - 今まで作ったものをCodeIgnighterで作り直してみましょう。
 
 ### 【参考資料】  
