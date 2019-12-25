@@ -1,4 +1,4 @@
-### １－６－１．CodeIgnighterの概要（難易度：★★☆☆☆）
+### １－６－１．CodeIgnighterの概要（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 - 下記を参照し、CodeIgnighterの概要を理解しましょう。
 
 #### フレームワークとは？
@@ -26,14 +26,14 @@ MVCモデルとは、役割ごとにModel, View, Controllerに分割してコー
 #### TECH I.S.では多くあるフレームワークの中で一番簡単なCodeIgnighterを採用しました。
 ![image](https://user-images.githubusercontent.com/49708888/60318428-f4fb1b80-99ad-11e9-9ed1-680aa3886fb1.png)
 
-### １－６－２．CodeIgnighter環境構築（難易度：★★☆☆☆）
+### １－６－２．CodeIgnighter環境構築（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 - CodeIgnighterを自分のPCにダウンロードしてください。
     - URL：[https://codeigniter.com/](https://codeigniter.com/)
 
-### １－６－３．CodeIgnighter移行（ひとこと掲示板）（難易度：★★★★☆）
+### １－６－３．CodeIgnighter移行（ひとこと掲示板）（難易度：★★★★☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 - 下記のCodeIgnighter書籍等を参考にしながら、ひとこと掲示板をCodeIgnighterで作り直してみましょう。
 
-### １－６－４．CodeIgnighter移行（その他）（難易度：★★★★★）
+### １－６－４．CodeIgnighter移行（その他）（難易度：★★★★★）<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 - 今まで作ったものをCodeIgnighterで作り直してみましょう。
 
 ### 【参考資料】  
