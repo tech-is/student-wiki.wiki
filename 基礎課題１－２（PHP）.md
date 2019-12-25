@@ -1,12 +1,12 @@
-### １－２－１．paizaラーニング「PHP入門編」（難易度：★★☆☆☆）
+### １－２－１．paizaラーニング「PHP入門編」（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * paizaラーニング「PHP入門編」を実施してください。
     - URL：[https://paiza.jp/for_teams](https://paiza.jp/for_teams)
 
-### １－２－２．てはじめに（難易度：★☆☆☆☆）
+### １－２－２．てはじめに（難易度：★☆☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 変数を使用して「 4 + 5 = 9 」を表示させてください。
 
 
-### １－２－３．繰り返し系（難易度：★★☆☆☆）
+### １－２－３．繰り返し系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 #### １－２－３－１　繰り返し系１
 - phpで1～100を関数で出力してください
 #### １－２－３－２　繰り返し系２
@@ -23,7 +23,7 @@
 - 1から100を順番に足していくプログラムを作って演算結果を表示させてください
 
 
-### １－２－４．文字系（難易度：★★☆☆☆）
+### １－２－４．文字系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 #### １－２－４－１　文字系１
 - メールアドレスの@マークの前の文字列だけ取得する関数を作成してください
 #### １－２－４－２　文字系２
@@ -31,21 +31,21 @@
 #### １－２－４－３　文字系３
 - 文字列「すき家の牛丼」の文字数を関数で表示してください
 
-### １－２－５．配列系（難易度：★★☆☆☆）
+### １－２－５．配列系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 下記ページにある馬の情報を配列に格納し、出走馬の数を表示させるプログラムを作成してください
     - [http://imai.ashitaha.com/~hikawadai/uma11-2.php](http://imai.ashitaha.com/~hikawadai/uma11-2.php)
 
-### １－２－６．ファイル操作（難易度：★★☆☆☆）
+### １－２－６．ファイル操作（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 現在のフォルダにあるファイル名を表示させてください。
 
-### １－２－７．画像系（難易度：★★☆☆☆）
+### １－２－７．画像系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 #### １－２－７－１　画像系１
 - 画像のアップロードできるフォームを作ってサーバにアップさせてください。また、元ファイルとリサイズ(横幅100px程度)したサムネイルも一緒に保存してください。
 (リサイズはこちら：https://codeigniter.jp/user_guide/3/libraries/image_lib.html)  
 #### １－２－７－２　画像系２
 - 上記のアップロードされたファイルの拡張子を取得して表示させてください。
 
-### １－２－８．プチプログラム（難易度：★★★☆☆）
+### １－２－８．プチプログラム（難易度：★★★☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 #### １－２－８－１　じゃんけんプログラム
 - URLのようにじゃんけんプログラムを作ってください。
 - （参考URL）：http://demo.tofusystem.work/janken/index.php
