@@ -3,7 +3,7 @@
 * paizaラーニング「HTML/CSS入門編」を実施してください。
     - URL：[https://paiza.jp/for_teams](https://paiza.jp/for_teams)
 
-### １－１－２．自己紹介ページの作成（HTML）（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### １－１－２．自己紹介ページの作成（HTML）（難易度：★★☆☆☆）<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 
 * HTMLを使って自己紹介ページを作成してください。
 
@@ -23,7 +23,7 @@
     - 自己紹介ページ以外の子ページ（例えば、日記ページ等）を作成し、リンクしてください。
 
 
-### １－１－３．自己紹介ページの作成（CSS）（難易度：★★★☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### １－１－３．自己紹介ページの作成（CSS）（難易度：★★★☆☆）<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 
 * CSSを使って自己紹介ページをデザインしてください。
 
