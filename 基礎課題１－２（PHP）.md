@@ -18,9 +18,9 @@
 #### １－２－３－３　繰り返し系３<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 - 「phpで1～100をfor等のループ処理を使って画面上に表示してください」を10だけとばしてください
 #### １－２－３－４　繰り返し系４<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
-- 「phpで1～100をfor等のループ処理を使って画面上に表示してください」から3・15・16・55だけとばしてください
+- 「phpで1～100をfor等のループ処理を使って画面上に表示してください」を3・15・16・55だけとばしてください
 #### １－２－３－５　繰り返し系５<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
-- 「phpで1～100をfor等のループ処理を使って画面上に表示してください」から偶数だけ表示させてください
+- 「phpで1～100をfor等のループ処理を使って画面上に表示してください」を偶数だけ表示させてください
 #### １－２－３－６　繰り返し系６<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 - 掛け算の九九をfor等のループ処理を使って画面上に表示させてください
 #### １－２－３－７　繰り返し系７<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
