@@ -39,5 +39,5 @@ MVCモデルとは、役割ごとにModel, View, Controllerに分割してコー
 ### 【参考資料】  
 - 下記にCodeIgnighterの書籍がありますのでご活用ください！
     -  [codeigniter書籍PDF版](https://drive.google.com/open?id=1uqYBEh1NnqMfRtYmvvZccKtH6StbmvMM)  
-- index.phpを取り除きたい場合は、下記を参照に設定の見直しを行ってください。
+- URIの中にあるindex.phpを取り除きたい場合は、下記を参照に設定の見直しを行ってください。
     -  [codeigniter参考資料](codeigniter参考資料)  
