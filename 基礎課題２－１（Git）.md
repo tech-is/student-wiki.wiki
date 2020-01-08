@@ -1,5 +1,20 @@
 ### ２－１．以下を参考にgit環境構築を行う（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
-[ローカルにgitを入れる](ローカルにgitを入れる) 
+
+#### gitのインストール(Windowsのみ)
+
+> Macはデフォルトでインストールされているのでスキップしてよい
+
+[https://gitforwindows.org/](https://gitforwindows.org/) からダウンロードしてインストールする。  
+基本デフォルトのままで良いが、トラブル発生を軽減するために、以下は変更を推奨する。
+- Adjusting your PATH environment
+    - 「Use Git from Git Bash only」を選ぶ
+    - デフォルトだとPATH環境変数に追加されるが、不用意にPATHを汚さない方が気持ちよいため
+- Choosing HTTPS transport backend
+    - 「Use the OpenSSL library」を選ぶ
+    - OpenSSLと依存するライブラリを増やすより、Windowsの機能を使うほうが安心なため
+- Configuring the line editing conversions
+    - 「Checkout as-is commit as-is」を選ぶ
+    - チェックアウトやコミット時に改行コードを変換しないようにするため
 
 ### ２－１．以下を参考にコマンドを頭に入れる（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 [gitコマンド集](gitコマンド集) 
