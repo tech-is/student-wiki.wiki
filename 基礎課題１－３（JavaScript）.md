@@ -21,7 +21,6 @@
 
 ### １－３－７．サイコロプログラム（難易度：★★★☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * ボタンを押すとサイコロを振った結果の数値が表示されるプログラムを作成してください。
-    - 例：https://mahjong.org/program_003/#JavaScript
 
 ### 【参考資料】  
 - paizaの学習内容では物足りない場合は、ドットインストールも勉強してみましょう！
