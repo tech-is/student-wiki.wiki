@@ -26,12 +26,8 @@
 
 ***
 ### 【STEP2】  チーム開発  
-1. paizaでgit入門を学習
-1. [ローカルにgitを入れる](ローカルにgitを入れる)
-1. gitシュミレーション
-1. [システム開発の進め方](システム開発の進め方)
-1. [Techisでのチーム開発](Techisでのチーム開発)  
-[設計書テンプレート](https://drive.google.com/open?id=1fLJz_PHgzFu5GiJAmxQ6SsY1brDBO0aD)
+-  [[基礎課題２－１（Git）]]
+-  [[基礎課題２－２（設計書）]]
 
 ***
 ### 【STEP3】自主制作(ポートフェリオ)
