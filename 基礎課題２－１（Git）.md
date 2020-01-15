@@ -23,6 +23,19 @@
 1. [https://tortoisegit.org/download/](https://tortoisegit.org/download/) から64bit版をダウンロードしてインストールする
 1. 同じページからLanguage PacksのJapaneseの64bit版をダウンロードしてインストールする
 
+#### git初期設定
+
+> Windowsはスタートメニューから「Git Bash」、MacはSpotlightなどから「ターミナル」を起動して設定する
+
+```
+git config --global user.name "githubに登録したユーザー名"
+git config --global user.email "githubに登録したユーザー名@users.noreply.github.com"
+```
+
+- `user.name`は任意の名前で良いが、githubのユーザー名にすると悩まなくて良い。
+- `user.email`はコミットした人の判別に使われる。  
+登録したアドレスは漏れるため、`@users.noreply.github.com` のダミーアドレスが使用でき、この方が安全。
+
 ### ２－１．以下を参考にコマンドを頭に入れる（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 [gitコマンド集](gitコマンド集) 
 
