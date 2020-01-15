@@ -45,7 +45,7 @@
 ### １－２－７．画像系（難易度：★★☆☆☆）
 #### １－２－７－１　画像系１<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 - 画像のアップロードできるフォームを作ってサーバにアップさせてください。また、元ファイルとリサイズ(横幅100px程度)したサムネイルも一緒に保存してください。
-(リサイズはこちら：https://codeigniter.jp/user_guide/3/libraries/image_lib.html)  
+
 #### １－２－７－２　画像系２<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 - 上記のアップロードされたファイルの拡張子を取得して表示させてください。
 
