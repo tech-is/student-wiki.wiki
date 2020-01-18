@@ -74,4 +74,5 @@
 - [LINUXの種類](https://eng-entrance.com/linux-distribution-compare)  
 - [良いコードを書く技術](https://qiita.com/NoriakiOshita/items/e60ab5bb01b90d927ae5)  
 - [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
+- [[SSH道場]]
 ***
