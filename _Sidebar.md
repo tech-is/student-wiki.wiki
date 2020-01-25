@@ -77,4 +77,5 @@
 - [その他重要チャンネル](https://techis-hq.slack.com/messages/CJNL9FYBF)
 - [[SSH道場]]
 - [[WEB面接注意点]]
+- [[ネットショッピング構築]]
 ***
