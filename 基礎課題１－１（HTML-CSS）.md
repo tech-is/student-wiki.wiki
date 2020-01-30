@@ -47,4 +47,7 @@
     -  [ドットインストール（はじめてのCSS）](https://dotinstall.com/lessons/basic_css_v5)  
     -  [ドットインストール（Visual Studio Code入門）](https://dotinstall.com/lessons/basic_vscode) 
 - 下記URLでもCSSのことがまとめられているので、ご活用ください！
-    -  [CSS初心者向け解説](https://gray-code.com/html_css/)  
+    -  [CSS初心者向け解説](https://gray-code.com/html_css/)
+
+- HTMLのタグ一覧
+    -  [htmlリファレンス](http://www.htmq.com/)  
