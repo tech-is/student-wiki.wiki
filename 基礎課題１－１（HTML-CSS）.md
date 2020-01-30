@@ -50,4 +50,4 @@
     -  [CSS初心者向け解説](https://gray-code.com/html_css/)
 
 - HTMLのタグ一覧
-    -  [html・CSSタグリファレンス](http://www.htmq.com/)  
+    -  [html・CSSタグリファレンス](http://www.htmq.com/)  HTMLの目的別の入力フォームの欄は必ず必要
