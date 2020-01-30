@@ -50,4 +50,4 @@
     -  [CSS初心者向け解説](https://gray-code.com/html_css/)
 
 - HTMLのタグ一覧
-    -  [htmlリファレンス](http://www.htmq.com/)  
+    -  [html・CSSタグリファレンス](http://www.htmq.com/)  
