@@ -1,4 +1,4 @@
-## HTMLをそのままPDFにするサンプルです。
+### HTMLをそのままPDFにするサンプルです。
 * TECH I.Sのリポジトリに保存してます
 https://github.com/tech-is/HtmlToPdf
 
