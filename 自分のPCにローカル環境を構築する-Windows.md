@@ -1,16 +1,12 @@
-### XAMPPのインストール
+### XAMPPのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+
 
 apache+php+mysql 等が一気にインストールでき、管理も簡単なソフトウェアがあります。  
 こちらをインストールしてください。  
 **https://www.apachefriends.org/jp/index.html**  
 
-### xdebugのインストール
-PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
-その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグを行うにはxDebugというPHPの拡張機能を入れる必要があります。  
-参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db  
-を見ながら行うのですが自分でやるのが難しい方はわかる人に入れ方を教えてもらって下さい。
+### Visual Studio Codeのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
-### Visual Studio Codeのインストール
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
 
 > [日本語化]  
@@ -24,7 +20,7 @@ PHPをメインに勉強していくにつれて、書いたプログラムが�
 > [その他おすすめプラグイン]  
 > https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234  
 
-### 森さんおススメVScodeプラグイン
+### 森さんおススメVScodeプラグイン<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 >【Japanese Language Pack for Visual Studio Code】  
 >VSCodeを日本語化してくれます  
 >https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-ja  
@@ -40,6 +36,12 @@ PHPをメインに勉強していくにつれて、書いたプログラムが�
 >https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-intellisense  
 >【Live Share】  
 >他の人と一緒に1つのコードを書くことができるようになります。  
+
+### xdebugのインストール<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
+PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
+その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグを行うにはxDebugというPHPの拡張機能を入れる必要があります。  
+参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db  
+を見ながら行うのですが自分でやるのが難しい方はわかる人に入れ方を教えてもらって下さい。
 >使うにはMicrosoftアカウントかGitHubアカウントが必要になります。  
 >https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare  
 
