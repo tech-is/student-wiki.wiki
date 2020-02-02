@@ -1,4 +1,8 @@
-### ２－１．以下を参考にgit環境構築を行う（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### ２－１－１．paizaラーニング（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+* paizaラーニング「Git入門編」、「シェルコマンド入門編」、「Linux入門編」を実施してください。
+    - URL：[https://paiza.jp/for_teams](https://paiza.jp/for_teams)
+
+### ２－１－２．以下を参考にgit環境構築を行う（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 #### gitのインストール(Windowsのみ)
 
@@ -37,7 +41,7 @@ git config --global user.email "githubに登録したユーザー名@users.norep
 - `user.email`はコミットした人の判別に使われる。  
 登録したアドレスは漏れるため、`@users.noreply.github.com` のダミーアドレスが使用でき、この方が安全。
 
-### ２－１．以下を参考にコマンドを頭に入れる（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### ２－１－３．以下を参考にコマンドを頭に入れる（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 [gitコマンド集](gitコマンド集) 
 
 
