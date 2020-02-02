@@ -1,12 +1,12 @@
-### MAMPのインストール
+### MAMPのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 https://qiita.com/kuro-wassan/items/1cb32995acc07a4b4cc6
 
-### Visual Studio Codeのインストール
+### Visual Studio Codeのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)の「Download for Mac」でダウンロードしてインストールします
 
-### phpファイルの作成・編集
+### phpファイルの作成・編集<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 Visual Studio Codeを起動して `/Applications/MAMP/htdocs/` フォルダを開いてphpファイルを作成・編集します。
 - 例）test.phpファイルを作成し、プログラムを実行してみる。
