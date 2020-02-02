@@ -37,6 +37,9 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 >【Live Share】  
 >他の人と一緒に1つのコードを書くことができるようになります。  
 
+あとはお好みでどうぞ！  
+僕は結構色変えたりしてます。
+
 ### xdebugのインストール<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
 その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグを行うにはxDebugというPHPの拡張機能を入れる必要があります。  
@@ -45,5 +48,4 @@ PHPをメインに勉強していくにつれて、書いたプログラムが�
 >使うにはMicrosoftアカウントかGitHubアカウントが必要になります。  
 >https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare  
 
-あとはお好みでどうぞ！  
-僕は結構色変えたりしてます。
+
