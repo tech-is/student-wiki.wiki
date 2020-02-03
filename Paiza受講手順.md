@@ -1,7 +1,9 @@
 # Paiza受講手順
+* paizaアカウントは講師から発行してもらってください。
+* メールが届きますのでそこからパスワードを登録し、Paizaラーニング([https://paiza.jp/for_teams](https://paiza.jp/for_teams))にログイン動画を視聴してください。
 
-* 
 <img width="600" alt="paiza1" src="https://user-images.githubusercontent.com/58512836/73604931-29d1ef80-45db-11ea-9d8d-9593d664fa92.png">
+* 
 
 <img width="600" alt="paiza2" src="https://user-images.githubusercontent.com/58512836/73604932-2d657680-45db-11ea-9360-cb5b90fea8bb.png">
 
