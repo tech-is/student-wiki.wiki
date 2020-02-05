@@ -89,4 +89,5 @@
 - [[SSH道場]]
 - [[ネットショッピング構築]]
 - [[HTMLからPDFを作成する]]
+- [マナブのSEO](https://www.youtube.com/watch?v=7J30apoL3nQ)
 ***
