@@ -36,8 +36,8 @@
 - 文字列「すき家の牛丼」の文字数を関数で表示してください
 
 ### １－２－５．配列系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
-* 下記ページにある馬の情報を多次元配列に格納（ページ読み込みをせず、直接べた書きで格納してOK）し、格納した配列をもとに下記ページのように出走馬の数と馬の情報を表示させるプログラムを作成してください。
-    - [http://imai.ashitaha.com/~hikawadai/uma11-2.php](http://imai.ashitaha.com/~hikawadai/uma11-2.php)
+* 下記画像のリストの情報を多次元配列に格納し、繰り返し文(forなど)を使って表(テーブル)を作成してください。
+![image](https://user-images.githubusercontent.com/49708888/75328207-fd02b680-58c0-11ea-819c-fc1b51d067d4.png)
 
 ### １－２－６．ファイル操作（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 現在のフォルダにあるファイル名を表示させてください。
