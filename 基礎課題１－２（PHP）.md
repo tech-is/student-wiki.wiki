@@ -37,9 +37,8 @@
 
 ### １－２－５．配列系（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 下記画像のリストの情報を多次元配列に格納し、繰り返し文(forなど)を使って表(HTMLのテーブル使って)を作成してください。
-![image](https://user-images.githubusercontent.com/49708888/75328207-fd02b680-58c0-11ea-819c-fc1b51d067d4.png)
-→
-![image](https://user-images.githubusercontent.com/49708888/75329095-6afbad80-58c2-11ea-952d-feb5dd01a179.png)
+![リスト](https://user-images.githubusercontent.com/49708888/75330366-51f3fc00-58c4-11ea-829f-5d5d484966ef.jpg)
+
 
 ### １－２－６．ファイル操作（難易度：★★☆☆☆）<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 * 現在のフォルダにあるファイル名を表示させてください。
