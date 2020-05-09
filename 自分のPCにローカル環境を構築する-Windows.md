@@ -1,11 +1,11 @@
-### XAMPPのインストール<img width="35" alt="required" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### XAMPPのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 
 apache+php+mysql 等が一気にインストールでき、管理も簡単なソフトウェアがあります。  
 こちらをインストールしてください。  
 **https://www.apachefriends.org/jp/index.html**  
 
-### Visual Studio Codeのインストール<img width="35" alt="required" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
+### Visual Studio Codeのインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
 [Visual Studio Codeのサイト](https://code.visualstudio.com/)からダウンロードしてインストールします。 
 
