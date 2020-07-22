@@ -97,7 +97,7 @@
 - [マナブのSEO](https://www.youtube.com/watch?v=7J30apoL3nQ)
 - [ゴリラと学ぶvim講座](https://knowledge.sakura.ad.jp/21687/)
 - [[PHPエラーの種類]]
-- [[Mac関連Tips]]
-- [[VS Code関連Tips]]
-- [[MySQL関連Tips]]
+- [[Mac関連のTips]]
+- [[VS Code関連のTips]]
+- [[MySQL関連のTips]]
 ***
