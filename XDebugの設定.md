@@ -17,7 +17,7 @@ TODO: 未作成
     xdebug.remote_enable=1
     xdebug.remote_autostart=1
     ```
-1. MAMPでサーバーを再起動します
+1. MAMPサーバーを再起動します
 
 #### Visual Studio Codeの設定(Windows,Mac共通)
 
