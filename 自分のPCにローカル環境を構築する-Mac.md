@@ -15,11 +15,11 @@ Visual Studio Codeを起動して `/Applications/MAMP/htdocs/` フォルダを�
 - 例）phpinfo.phpファイルを作成し、プログラムを実行してみる
     - Visual Studio Codeから`/Applications/MAMP/htdocs/` フォルダを開きます（[参考](https://github.com/tech-is/student-wiki/wiki/Mac関連Tips#visual-studio-codeで任意のフォルダを開く)）
     - 新規ファイル `phpinfo.php` を作成し、以下を入力して保存します
-  ```
-  <?php
-  phpinfo();
-  ?>
-  ```
+      ```
+      <?php
+      phpinfo();
+      ?>
+      ```
     - [http://localhost/phpinfo.php](http://localhost/phpinfo.php) でアクセスし、プログラムの結果が表示されることを確認できれば、環境構築は完了となります
 
 ### XDebugの設定<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
