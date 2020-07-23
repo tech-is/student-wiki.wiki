@@ -40,12 +40,10 @@ apache+php+mysql 等が一気にインストールでき、管理も簡単なソ
 あとはお好みでどうぞ！  
 僕は結構色変えたりしてます。
 
-### xdebugのインストール<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
-PHPをメインに勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
-その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグを行うにはxDebugというPHPの拡張機能を入れる必要があります。  
-参考サイト https://qiita.com/hitotch/items/7b2895f9822ded3fa7db  
-を見ながら行うのですが自分でやるのが難しい方はわかる人に入れ方を教えてもらって下さい。
->使うにはMicrosoftアカウントかGitHubアカウントが必要になります。  
->https://marketplace.visualstudio.com/items?itemName=ms-vsliveshare.vsliveshare  
+### XDebugの設定<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
 
+PHPを勉強していくにつれて、書いたプログラムが何故か動かないということが結構出てくると思います。  
+その原因を特定するためにデバッグという作業を行うのですが、PHPをデバッグするための設定です。  
+必要になった地点で設定するので構いません。  
 
+詳細は、[XDebugの設定](XDebugの設定) を参照してください。
