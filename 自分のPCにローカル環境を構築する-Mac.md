@@ -2,8 +2,8 @@
 
 https://qiita.com/kuro-wassan/items/1cb32995acc07a4b4cc6
 
-> アプリケーションに「MAMP」と「MAMP PRO」がインストールされますが、使うのは「MAMP」フォルダの「MAMP」です。  
-> 「MAMP PRO」はゴミ箱に移動しても構いません。
+アプリケーションに「MAMP」と「MAMP PRO」がインストールされますが、使うのは「MAMP」フォルダの「MAMP」です。  
+「MAMP PRO」はゴミ箱に移動しても構いません。
 
 ### Visual Studio Code(VS Code)のインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
