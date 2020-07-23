@@ -1,4 +1,4 @@
-### XDebugの設定<img width="35" alt="任意" src="https://user-images.githubusercontent.com/58512836/71432434-00d95780-271d-11ea-8a25-9f987a73156c.png">
+### XDebugの設定
 
 PHPの設定部分はWindowsとMacで手順が異なります。  
 
