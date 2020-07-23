@@ -1,10 +1,19 @@
 ### XDebugの設定
 
+最近のXAMPPおよびMAMPにはxdebugが同梱されているため、比較的簡単にデバッグ環境を整えられます。  
 PHPの設定部分はWindowsとMacで手順が異なります。  
 
 #### PHPの設定(Windowsの場合)
 
-TODO: 未作成
+1. `C:\xampp\php\php.ini` をVisual Studio Codeなどで開く
+1. 末尾に次を追加
+    ```
+    [XDebug]
+    zend_extension=C:\xampp\php\ext\php_xdebug.dll
+    xdebug.remote_enable=1
+    xdebug.remote_autostart=1
+    ```
+1. XAMPPのApacheを再起動する
 
 #### PHPの設定(Macの場合)
 
