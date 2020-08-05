@@ -17,7 +17,7 @@ Apacheではデフォルトでhtdocs以下のファイル一覧が表示でき�
 
 Visual Studio Codeを起動して `/Applications/MAMP/htdocs/` フォルダを開いてphpファイルを作成・編集します。
 - 例）phpinfo.phpファイルを作成し、プログラムを実行してみる
-    - Visual Studio Codeから`/Applications/MAMP/htdocs/` フォルダを開きます（[参考](https://github.com/tech-is/student-wiki/wiki/Mac関連Tips#visual-studio-codeで任意のフォルダを開く)）
+    - Visual Studio Codeから`/Applications/MAMP/htdocs/` フォルダを開きます（[参考](https://github.com/tech-is/student-wiki/wiki/Macの関連Tips#visual-studio-codeで任意のフォルダを開く)）
     - 新規ファイル `phpinfo.php` を作成し、以下を入力して保存します
       ```
       <?php
