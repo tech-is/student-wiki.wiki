@@ -10,7 +10,8 @@ Apacheではデフォルトでhtdocs以下のファイル一覧が表示でき�
 
 ### Visual Studio Code(VS Code)のインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
-[Visual Studio Codeのサイト](https://code.visualstudio.com/)の「Download for Mac」でダウンロードしてインストールします。
+[Visual Studio Codeのサイト](https://code.visualstudio.com/)の「Download for Mac」でダウンロードしてインストールします。  
+インストール後にこちらの [VS Code関連のTips](https://github.com/tech-is/student-wiki/wiki/VS-Code関連のTips) を参考に初期設定を行います。
 
 ### phpファイルの作成・編集<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
