@@ -4,6 +4,11 @@
     - Japanese Language Pack for Visual Studio Code （日本語化されます）
     - PHP Intelephense （PHPのエラーを指摘してくれます）
 
+**インストール時に行う初期設定は以上です。**  
+以下は、必要になった時に参照してください。
+
+***
+
 ### 入力補完
 - `!` を入力してTabキーを押すとHTMLの雛形が入力されます
 - < > を付けずに `table` などのタグ名を直接入力してTabで補完されます
