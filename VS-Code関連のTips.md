@@ -2,6 +2,7 @@
 - プルダウンメニューで「ファイル > 自動保存」を選択して自動保存を有効にします
 - 機能拡張ボタンから次をインストール
     - Japanese Language Pack for Visual Studio Code （日本語化されます）
+    - PHP Intelephense （PHPのエラーを指摘してくれます）
 
 ### 入力補完
 - `!` を入力してTabキーを押すとHTMLの雛形が入力されます
