@@ -2,11 +2,11 @@
 
 https://qiita.com/kuro-wassan/items/1cb32995acc07a4b4cc6
 
+**最新のMAMPではWeb ServerにNginxが使われるようになっていますが、設定でApacheを使うように変更してください。**  
+Apacheではデフォルトでhtdocs以下のファイル一覧が表示できるようになっています。  
+
 アプリケーションに「MAMP」と「MAMP PRO」がインストールされますが、使うのは「MAMP」フォルダの「MAMP」です。  
 「MAMP PRO」はゴミ箱に移動しても構いません。  
-
-**最新のMAMPではWeb ServerにNginxが使われるようになっていますが、設定でApacheを使うように変更してください。**  
-Apacheではデフォルトでhtdocs以下のファイル一覧が表示されるようになっています。
 
 ### Visual Studio Code(VS Code)のインストール<img width="35" alt="必須" src="https://user-images.githubusercontent.com/58512836/71432435-03d44800-271d-11ea-9ef9-dfafa1b45e25.png">
 
