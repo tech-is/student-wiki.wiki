@@ -3,7 +3,7 @@
 https://qiita.com/kuro-wassan/items/1cb32995acc07a4b4cc6
 
 **設定でWeb ServerをNginxからApacheに変更します。**  
-Apacheではデフォルトでhtdocs以下のファイル一覧が表示できるようになっています。  
+Apacheではデフォルトでhtdocs以下のファイル一覧を表示することができます。  
 
 使うのはアプリケーションの「MAMP」フォルダの「MAMP」です。  
 「MAMP PRO」は使わないのでゴミ箱に移動してもかまいません。  
