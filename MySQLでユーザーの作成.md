@@ -13,6 +13,3 @@ rootを使う場合の初期パスワードは「[こちら](https://github.com/
     ```sql
     GRANT ALL PRIVILEGES ON *.* TO 'admin'@'%';
     ```
-
-パスワードやユーザ名は自由に決めてください。  
-このIDとパスワードはphpからmysqlにアクセスする際に利用します。
