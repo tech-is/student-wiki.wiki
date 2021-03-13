@@ -102,4 +102,5 @@
 - [[Mac関連のTips]]
 - [[VS Code関連のTips]]
 - [[MySQL関連のTips]]
+- [phpmailer２段階認証](https://www.evernote.com/shard/s41/sh/fbdffdef-ea19-f06d-8679-a728c41e9b51/20cdc95e7719e2bf9b03944549308cbb)
 ***
