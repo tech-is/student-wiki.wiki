@@ -15,7 +15,7 @@
     - デフォルトだとPATH環境変数に追加されるが、不用意にPATHを汚さない方が気持ちよいため
 - Choosing HTTPS transport backend
     - 「Use the OpenSSL library」を選ぶ
-    - OpenSSLと依存するライブラリを増やすより、Windowsの機能を使うほうが安心なため
+    - opensslコマンドが使えるようになり、必要となる場合もあるため
 - Configuring the line editing conversions
     - 「Checkout as-is commit as-is」を選ぶ
     - チェックアウトやコミット時に改行コードを変換しないようにするため
